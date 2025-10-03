@@ -22,7 +22,7 @@
     </td>
     <td class="px-6 py-4 whitespace-nowrap text-sm">
         @if($post->is_archived)
-            <span class="text-amber-400 font-semibold">Yes</span>
+            <span class="text-green-500 font-semibold">Yes</span>
         @else
             <span class="text-blue-500 font-semibold">No</span>
         @endif
